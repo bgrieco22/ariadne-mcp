@@ -1,5 +1,7 @@
 # Ariadne for Therapists: MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bgrieco22-ariadne-mcp-3370d334/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bgrieco22-ariadne-mcp-3370d334)
+
 Free marketing tools for therapists in private practice, available to any AI assistant or agent that speaks the [Model Context Protocol](https://modelcontextprotocol.io).
 
 **Endpoint:** `https://therapists.ariadnemarketing.com/mcp`
